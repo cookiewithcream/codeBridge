@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CodeBridge — Developer Community</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body data-page="home">
+  <div id="app-header"></div>
+  <div class="layout">
+    <div id="app-sidebar"></div>
+    <main class="main-column">
+      <section class="hero">
+        <span class="eyebrow"><i class="bi bi-globe2"></i> ARABIC & ENGLISH COMMUNITY</span>
+        <h1>Where developers connect,<br>learn, and build together.</h1>
+        <p>Ask technical questions in Arabic or English and get clear answers from a community that speaks your language.</p>
+        <a href="ask.html" class="btn btn-accent">Ask a question <i class="bi bi-arrow-right ms-2"></i></a>
+      </section>
+      <div class="section-head">
+        <div><h2>Explore questions</h2><p>Discover what the community is discussing</p></div>
+        <div class="sort-tabs"><button class="active" data-sort="trending">Trending</button><button data-sort="newest">Newest</button><button data-sort="unanswered">Unanswered</button></div>
+      </div>
+      <div class="filter-pills">
+        <button class="active" data-language="all">All languages</button><button data-language="en">English</button><button data-language="ar">العربية</button>
+      </div>
+      <div id="question-list" class="question-list" aria-live="polite"></div>
+    </main>
+    <aside class="right-column">
+      <section class="panel"><h3>Popular tags <a class="float-end small text-decoration-none" href="tags.html">View all</a></h3><div id="popular-tags"></div></section>
+      <section class="panel"><h3>Community pulse</h3><div class="stats-grid"><div class="stat"><strong id="stat-users">—</strong><span>Developers</span></div><div class="stat"><strong id="stat-questions">—</strong><span>Questions</span></div><div class="stat"><strong id="stat-answers">—</strong><span>Answers</span></div></div></section>
+    </aside>
+  </div>
+  <div id="app-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/config.js"></script><script src="assets/js/api.js"></script><script src="assets/js/components.js"></script><script src="assets/js/app.js"></script>
+</body></html>
